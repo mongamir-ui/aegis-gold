@@ -4,5 +4,6 @@ node_modules
 .claude
 
 # local env files
-.env*
-!.env.example
+.env
+backend/.env
+__pycache__
